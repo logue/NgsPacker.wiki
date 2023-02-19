@@ -56,3 +56,5 @@ Then remove the line for the language you are removing in NgsPacker.csproj.
 If you build in this state, Russian will be added to the language setting item on the setting page, and please confirm that the translated text is reflected.
 
 ![image](https://user-images.githubusercontent.com/480173/219906307-81cff749-8f7f-4dcc-a1e5-e5801bb184d0.png)
+
+Note that the language key may change in the future.
